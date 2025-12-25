@@ -1,0 +1,20 @@
+.box {
+    height: 100px;
+    margin-bottom: 15px;
+    color: white;
+    text-align: center;
+    line-height: 100px;
+    font-size: 22px;
+}
+
+.w-16 {
+    width: 16.66%;
+}
+
+.w-33 {
+    width: 33.33%;
+}
+
+.w-41 {
+    width: 41.66%;
+}
